@@ -7,6 +7,6 @@ There are lots of ways to help out, from joining our team of lesson creators to 
 
 Below are some must read pages for **Developers** at Seva-Business.
 
-* Developers
+* [Developers](Developers)
 
 Feel Free to Join Our Slack Channel for any queries/issues or to say hello,too :) 
