@@ -8,5 +8,8 @@ There are lots of ways to help out, from joining our team of lesson creators to 
 Below are some must read pages for **Developers** at Seva-Business.
 
 * [Developers](Developers)
+* [Overview Of The Codebase](overViewofCodebase)
+* [Coding Style Guide](codingStyleGuide)
+* [File Naming Convention and Directory Structure](instructionsBeforeContributing)
 
 Feel Free to Join Our Slack Channel for any queries/issues or to say hello,too :) 
