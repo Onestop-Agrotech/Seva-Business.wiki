@@ -4,7 +4,7 @@ Thanks for your interest in improving the **Seva** platform! This page explains 
 
 If you face any issues you can open a issue at our [IssueTracker](https://github.com/Onestop-Agrotech/Seva-Business/issues) or you can simply drop a message to our Slack Community and also can post a message to our developers
 
-### ## Setting things up
+### Setting things up
 So getting started with Seva isn't much difficult, if you have some knowledge of git and flutter you can easily start contributing.
 
 That said, we strongly recommend that you be open to learning new things. If you need to brush up on some of the technologies used in Seva, here are some resources that may help:
@@ -12,6 +12,9 @@ That said, we strongly recommend that you be open to learning new things. If you
 * Flutter
 * Git and Github
 * Firebase
+
+### Local development
+So starting with setting up the project on your own system locally there are some steps that need to be followed
 
 
 
