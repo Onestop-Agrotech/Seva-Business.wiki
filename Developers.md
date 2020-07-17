@@ -9,8 +9,8 @@ So getting started with Seva isn't much difficult, if you have some knowledge of
 
 That said, we strongly recommend that you be open to learning new things. If you need to brush up on some of the technologies used in Seva, here are some resources that may help:
 
-* Flutter
-* Git and Github
+* Flutter[Flutter](https://flutter.dev/)
+* Github[Github](https://guides.github.com/)
 * Firebase
 
 ### Local development
