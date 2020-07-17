@@ -2,4 +2,16 @@ These are some instructions for developers who would like to contribute code to 
 
 Thanks for your interest in improving the **Seva** platform! This page explains how to get set up, how to find something to work on, and how to make a code change.
 
-If you face any issues you can open a issue at our [IssueTracker](https://github.com/Onestop-Agrotech/Seva-Business/issues)
+If you face any issues you can open a issue at our [IssueTracker](https://github.com/Onestop-Agrotech/Seva-Business/issues) or you can simply drop a message to our Slack Community and also can post a message to our developers
+
+### ## Setting things up
+So getting started with Seva isn't much difficult, if you have some knowledge of git and flutter you can easily start contributing.
+
+That said, we strongly recommend that you be open to learning new things. If you need to brush up on some of the technologies used in Seva, here are some resources that may help:
+
+* Flutter
+* Git and Github
+* Firebase
+
+
+
