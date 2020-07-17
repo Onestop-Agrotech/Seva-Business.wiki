@@ -1,5 +1,5 @@
 * [Readme](https://github.com/Onestop-Agrotech/Seva-Business/edit/master/README.md#Onestop-Agrotech/Seva-Business)
 * [Developers](Developers)
 * [Overview Of The Codebase](overViewofCodebase)
-* [Coding Style Guide](Wiki Page Name)
-* [File Naming Convention and Directory Structure](Wiki Page Name)
+* [Coding Style Guide](codingStyleGuide)
+* [File Naming Convention and Directory Structure](instructionsBeforeContributing)
