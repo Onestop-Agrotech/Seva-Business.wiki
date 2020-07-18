@@ -16,7 +16,7 @@ That said, we strongly recommend that you be open to learning new things. If you
 **Make sure the following should be installed in the system to run the project**
 * flutter stable version
 * an IDE we prefer VS Code
-* IOS/Android emulator
+* IOS/Android emulator (setup through Android Studeio or Xcode)
 
 
 ### Local development
