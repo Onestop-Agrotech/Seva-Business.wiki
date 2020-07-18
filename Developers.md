@@ -17,9 +17,8 @@ That said, we strongly recommend that you be open to learning new things. If you
 So starting with setting up the project on your own system locally, there are some steps that need to be followed
 1. Fork the repo
 2. git clone
-3. cd Seva-Business
-4. flutter pub get
-5. run without debugging (make sure you have setup a android/ios emulator)
+3. flutter pub get in the repository root
+4. run without debugging (make sure you have setup a android/ios emulator)
 
 
 
