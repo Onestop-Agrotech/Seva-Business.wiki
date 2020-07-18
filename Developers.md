@@ -14,6 +14,9 @@ That said, we strongly recommend that you be open to learning new things. If you
 * [Firebase](https://firebase.google.com/)
 
 **Make sure the following should be installed in the system to run the project**
+* flutter stable version
+* an IDE we prefer VS Code
+* IOS/Android emulator
 
 
 ### Local development
