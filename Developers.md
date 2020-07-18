@@ -13,6 +13,9 @@ That said, we strongly recommend that you be open to learning new things. If you
 * [Github](https://guides.github.com/)
 * [Firebase](https://firebase.google.com/)
 
+**Make sure the following should be installed in the system to run the project**
+
+
 ### Local development
 So starting with setting up the project on your own system locally, there are some steps that need to be followed
 1. Fork the repo
@@ -23,7 +26,7 @@ So starting with setting up the project on your own system locally, there are so
 ### Finding something to do
 After setting up the project locally you can start contributing by looking into one of the issues from [Issues](https://github.com/Onestop-Agrotech/Seva-Business/issues)
 
-A PR should be opened after resolving a Issue so that it can be merged to master after successful review from our maintainers
+A PR should be opened after resolving a Issue so that it can be merged to master after successful review from our maintainers.
 
 
 
