@@ -23,7 +23,7 @@ So starting with setting up the project on your own system locally, there are so
 ### Finding something to do
 After setting up the project locally you can start contributing by looking into one of the issues from [Issues](https://github.com/Onestop-Agrotech/Seva-Business/issues)
 
-A PR should be opened after completing a Issue so that it can be merged to master after successful review from our maintainers
+A PR should be opened after resolving a Issue so that it can be merged to master after successful review from our maintainers
 
 
 
