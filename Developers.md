@@ -11,10 +11,15 @@ That said, we strongly recommend that you be open to learning new things. If you
 
 * [Flutter](https://flutter.dev/)
 * [Github](https://guides.github.com/)
-* Firebase
+* [Firebase](https://firebase.google.com/)
 
 ### Local development
-So starting with setting up the project on your own system locally there are some steps that need to be followed
+So starting with setting up the project on your own system locally, there are some steps that need to be followed
+1. Fork the repo
+2. git clone
+3. cd Seva-Business
+4. flutter pub get
+5. run without debugging (make sure you have setup a android/ios emulator)
 
 
 
