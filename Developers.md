@@ -20,5 +20,9 @@ So starting with setting up the project on your own system locally, there are so
 3. flutter pub get in the repository root
 4. run without debugging (make sure you have setup a android/ios emulator)
 
+### Finding something to do
+After setting up the project locally you can start contributing by looking into one of the issues from [Issues](https://github.com/Onestop-Agrotech/Seva-Business/issues)
+
+
 
 
