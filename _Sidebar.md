@@ -1,4 +1,4 @@
-* [Readme](https://github.com/Onestop-Agrotech/Seva-Business/master/README.md#Onestop-Agrotech/Seva-Business)
+* [Readme](https://github.com/Onestop-Agrotech/Seva-Business/edit/master/README.md#Onestop-Agrotech/Seva-Business)
 * [Developers](Developers)
 * [Overview Of The Codebase](overViewofCodebase)
 * [Coding Style Guide](codingStyleGuide)
